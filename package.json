@@ -1,0 +1,23 @@
+{
+  "name": "primecloud-fullstack",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PrimeCloud storefront and API adapted for Netlify Functions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node -e \"console.log('PrimeCloud is a static Netlify site; API runs as Netlify Functions.')\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^8.12.1",
+    "serverless-http": "^3.2.0"
+  }
+}

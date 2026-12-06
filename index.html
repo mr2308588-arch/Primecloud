@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeCloud — All-in-One Web, Bot, Database & VPS Hosting</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+  <!-- Navbar -->
+  <nav class="border-b border-slate-800 bg-slate-900/85 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-500 to-cyan-400 flex items-center justify-center font-bold text-slate-950 text-lg">P</div>
+        <span class="font-bold text-xl tracking-tight">Prime<span class="text-brand-400">Cloud</span></span>
+        <span class="hidden sm:inline-block text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">GitHub Bot 1-Mo Free</span>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#services" class="hidden md:inline text-slate-300 hover:text-white transition">Hosting Types</a>
+        <a href="#packages" class="text-slate-300 hover:text-white transition">Packages</a>
+        <a href="#deployments" class="text-slate-300 hover:text-white transition">Dashboard</a>
+        <button onclick="openCheckoutModal('GitHub Messenger Bot (New User Free)', '0 BDT (1 Month Free)', 'GitHub Messenger Bot (1-Mo Free for New ID)', true)" class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2 rounded-lg font-medium transition shadow-lg shadow-emerald-600/20">Free GitHub Bot (1-Mo)</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-slate-800 py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold mb-4">NEW USER OFFER: Run Any GitHub Messenger Bot 100% FREE for 1 Month!</div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">Host <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-300">GitHub Bots, Web Apps, Databases &amp; VPS</span> in 60 Seconds</h1>
+      <p class="mt-4 text-slate-400 max-w-2xl mx-auto text-base sm:text-lg">New accounts get <strong>1 Month Free</strong> to host any <strong>GitHub Messenger Bot</strong> (GoatBot, FCA, Mirai) 24/7 with zero sleep — plus affordable plans for Web Apps, Databases &amp; Docker.</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <button onclick="openCheckoutModal('GitHub Messenger Bot (New User Free)', '0 BDT (1 Month Free)', 'GitHub Messenger Bot (1-Mo Free for New ID)', true)" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-white transition shadow-lg shadow-emerald-600/20">Claim 1-Month Free GitHub Bot</button>
+        <a href="#packages" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold text-slate-200 border border-slate-700 transition">View All Packages</a>
+      </div>
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-left">
+        <div class="bg-slate-900/90 border border-emerald-500/30 rounded-xl p-4"><div class="text-2xl font-bold text-emerald-400">1 Month Free</div><div class="text-xs text-slate-400 mt-1">New ID • GitHub Messenger Bot Only</div></div>
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-white">&lt; 45s</div><div class="text-xs text-slate-400 mt-1">1-Minute Build &amp; Live Boot</div></div>
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-cyan-400">99.99%</div><div class="text-xs text-slate-400 mt-1">24/7 Uptime • Zero Sleep</div></div>
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4"><div class="text-2xl font-bold text-pink-400">bKash / Nagad</div><div class="text-xs text-slate-400 mt-1">Send Money: 01729346749</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supported Hosting Types -->
+  <section id="services" class="py-12 border-b border-slate-800 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8"><h2 class="text-2xl font-bold">Everything You Can Host on PrimeCloud</h2><p class="text-slate-400 text-sm mt-1">Click any hosting type to launch immediately.</p></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+      <div onclick="openCheckoutModal('GitHub Messenger Bot (New User Free)', '0 BDT (1 Month Free)', 'GitHub Messenger Bot (1-Mo Free for New ID)', true)" class="cursor-pointer bg-slate-900 hover:border-emerald-400 border-2 border-emerald-500/50 rounded-xl p-5 transition relative"><span class="absolute top-3 right-3 text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">NEW ID FREE</span><div class="font-bold text-base text-white">1. GitHub Messenger Bots (1-Mo Free)</div><p class="text-slate-400 text-xs mt-1.5">Deploy any public/private GitHub Messenger bot repo (GoatBot V2, FCA, Mirai) free for 1 month on new accounts.</p></div>
+      <div onclick="openCheckoutModal('Pro Turbo', '850 BDT', 'Full-Stack Web App / API', false)" class="cursor-pointer bg-slate-900 hover:border-brand-500 border border-slate-800 rounded-xl p-5 transition"><div class="font-bold text-base text-white">2. Full-Stack Web Apps &amp; APIs</div><p class="text-slate-400 text-xs mt-1.5">Node.js, Express, Next.js, React, Python FastAPI/Django, PHP &amp; Laravel with free SSL &amp; custom domain.</p></div>
+      <div onclick="openCheckoutModal('Web Starter', '499 BDT', 'Static Site / React / Vite', false)" class="cursor-pointer bg-slate-900 hover:border-brand-500 border border-slate-800 rounded-xl p-5 transition"><div class="font-bold text-base text-white">3. Static &amp; Frontend Sites</div><p class="text-slate-400 text-xs mt-1.5">HTML/CSS/JS, React, Vue, Vite, and portfolio sites on global edge CDN with instant GitHub push deploy.</p></div>
+      <div onclick="openCheckoutModal('Pro Turbo', '850 BDT', 'Managed Database (Mongo/Postgres)', false)" class="cursor-pointer bg-slate-900 hover:border-brand-500 border border-slate-800 rounded-xl p-5 transition"><div class="font-bold text-base text-white">4. Managed Databases &amp; Redis</div><p class="text-slate-400 text-xs mt-1.5">MongoDB, PostgreSQL, MySQL, and Redis instances with daily automated backups and private internal networking.</p></div>
+      <div onclick="openCheckoutModal('Ultra Scale', '1750 BDT', 'Custom Docker Container', false)" class="cursor-pointer bg-slate-900 hover:border-brand-500 border border-slate-800 rounded-xl p-5 transition"><div class="font-bold text-base text-white">5. Custom Docker Containers</div><p class="text-slate-400 text-xs mt-1.5">Deploy any Dockerfile or Docker Hub image (FFmpeg media bots, Go, Rust, Java, n8n automation).</p></div>
+      <div onclick="openCheckoutModal('Dedicated Cloud VPS', '2990 BDT', 'Dedicated Root VPS', false)" class="cursor-pointer bg-slate-900 hover:border-brand-500 border border-slate-800 rounded-xl p-5 transition"><div class="font-bold text-base text-white">6. Dedicated Cloud VPS</div><p class="text-slate-400 text-xs mt-1.5">Full root SSH access, dedicated NVMe storage, IPv4 + IPv6, DDoS protection for heavy workloads.</p></div>
+    </div>
+  </section>
+
+  <!-- Monthly Packages -->
+  <section id="packages" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4"><div><h2 class="text-2xl sm:text-3xl font-bold">Monthly Hosting Packages</h2><p class="text-slate-400 text-sm mt-1">New users get GitHub Messenger Bot 1 month free; paid plans unlock all web, DB &amp; heavy bot features.</p></div><div class="text-xs text-slate-200 bg-slate-900 border border-pink-500/40 px-3.5 py-2 rounded-lg font-mono">bKash / Nagad Send Money: <span class="text-pink-400 font-bold">01729346749</span></div></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="bg-slate-900 border-2 border-emerald-500 rounded-2xl p-5 flex flex-col justify-between relative shadow-xl shadow-emerald-600/10"><span class="absolute -top-3 right-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">NEW ID TRIAL</span><div><span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300">GitHub Bot Only</span><h3 class="text-lg font-bold mt-3 text-white">GitHub Bot Free</h3><div class="mt-3 flex items-baseline gap-1.5"><span class="text-3xl font-extrabold text-emerald-400">0 BDT</span><span class="text-slate-400 text-xs">/1st month</span></div><p class="text-xs text-slate-400 mt-2">Only for New IDs running a GitHub Messenger Bot repo.</p><ul class="mt-5 space-y-2 text-xs text-slate-200"><li>• <strong>1 vCPU</strong> • <strong>1 GB RAM</strong></li><li>• <strong>GitHub Repo URL</strong> Required</li><li>• Messenger Bot Only (24/7)</li><li>• Auto-Restart &amp; Live Logs</li><li>• 1 Free Trial per New User ID</li></ul></div><button onclick="openCheckoutModal('GitHub Bot Free (New ID)', '0 BDT (1 Month Free)', 'GitHub Messenger Bot (1-Mo Free for New ID)', true)" class="mt-7 w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-xs text-white transition">Claim 1-Mo Free Bot</button></div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between"><div><span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300">Web &amp; Frontend</span><h3 class="text-lg font-bold mt-3">Web Starter</h3><div class="mt-3 flex items-baseline gap-1.5"><span class="text-2xl font-extrabold">499 BDT</span><span class="text-slate-400 text-xs">/month</span></div><p class="text-xs text-slate-400 mt-2">For static websites, landing pages, portfolios &amp; small APIs.</p><ul class="mt-5 space-y-2 text-xs text-slate-300"><li>• <strong>0.5 vCPU</strong> • <strong>512 MB RAM</strong></li><li>• <strong>5 GB NVMe</strong> SSD Storage</li><li>• Free Custom Domain + SSL</li><li>• 1-Click GitHub Auto-Deploy</li><li>• 100 GB Bandwidth / month</li></ul></div><button onclick="openCheckoutModal('Web Starter', '499 BDT', 'Static Site / React / Vite', false)" class="mt-7 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold text-xs transition">Order (499 BDT)</button></div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between"><div><span class="text-xs px-2.5 py-1 rounded-full bg-cyan-500/15 text-cyan-300">24/7 Bot Hosting</span><h3 class="text-lg font-bold mt-3">Bot Starter</h3><div class="mt-3 flex items-baseline gap-1.5"><span class="text-2xl font-extrabold">490 BDT</span><span class="text-slate-400 text-xs">/month</span></div><p class="text-xs text-slate-400 mt-2">After 1-mo free trial or for Telegram, Discord &amp; ZIP bots.</p><ul class="mt-5 space-y-2 text-xs text-slate-300"><li>• <strong>1 vCPU</strong> • <strong>1 GB RAM</strong></li><li>• <strong>15 GB NVMe</strong> SSD Storage</li><li>• 24/7 Always-On (No Sleep)</li><li>• Auto-Restart &amp; Crash Guard</li><li>• Live Console &amp; ENV Vault</li></ul></div><button onclick="openCheckoutModal('Bot Starter', '490 BDT', 'Node.js Messenger / Telegram Bot', false)" class="mt-7 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold text-xs transition">Order (490 BDT)</button></div>
+      <div class="bg-slate-900 border-2 border-brand-500 rounded-2xl p-5 flex flex-col justify-between relative shadow-xl shadow-brand-600/10"><span class="absolute -top-3 right-3 bg-brand-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">POPULAR</span><div><span class="text-xs px-2.5 py-1 rounded-full bg-brand-500/20 text-brand-300">Web + Bots + DB</span><h3 class="text-lg font-bold mt-3 text-white">Pro Turbo</h3><div class="mt-3 flex items-baseline gap-1.5"><span class="text-2xl font-extrabold">850 BDT</span><span class="text-slate-400 text-xs">/month</span></div><p class="text-xs text-slate-400 mt-2">Heavy bots, Full-Stack web apps &amp; managed databases.</p><ul class="mt-5 space-y-2 text-xs text-slate-200"><li>• <strong>2 vCPU</strong> • <strong>2 GB RAM</strong></li><li>• <strong>30 GB NVMe</strong> SSD Storage</li><li>• Up to 2 Bots / Web + 1 DB</li><li>• Custom Domain + Free SSL</li><li>• Priority Support &amp; Backup</li></ul></div><button onclick="openCheckoutModal('Pro Turbo', '850 BDT', 'Full-Stack Web App / API', false)" class="mt-7 w-full py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 font-semibold text-xs text-white transition">Order (850 BDT)</button></div>
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between"><div><span class="text-xs px-2.5 py-1 rounded-full bg-purple-500/15 text-purple-300">Docker / Multi-Bot</span><h3 class="text-lg font-bold mt-3">Ultra Scale</h3><div class="mt-3 flex items-baseline gap-1.5"><span class="text-2xl font-extrabold">1750 BDT</span><span class="text-slate-400 text-xs">/month</span></div><p class="text-xs text-slate-400 mt-2">For heavy FFmpeg/AI bots, Docker clusters &amp; high-traffic apps.</p><ul class="mt-5 space-y-2 text-xs text-slate-300"><li>• <strong>4 vCPU</strong> • <strong>4 GB RAM</strong></li><li>• <strong>80 GB NVMe</strong> SSD Storage</li><li>• Up to 5 Concurrent Services</li><li>• Docker + Root Terminal</li><li>• DDoS Shield &amp; Snapshots</li></ul></div><button onclick="openCheckoutModal('Ultra Scale', '1750 BDT', 'Custom Docker Container', false)" class="mt-7 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 font-semibold text-xs transition">Order (1750 BDT)</button></div>
+    </div>
+  </section>
+
+  <!-- Active Deployments & Live Console -->
+  <section id="deployments" class="py-12 border-t border-slate-800 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-2xl p-5"><div class="flex items-center justify-between mb-4"><h3 class="font-bold text-lg">Active Hosted Services</h3><button onclick="openCheckoutModal('GitHub Bot Free (New ID)', '0 BDT (1 Month Free)', 'GitHub Messenger Bot (1-Mo Free for New ID)', true)" class="text-xs bg-emerald-600 hover:bg-emerald-500 px-3 py-1.5 rounded-lg font-medium">+ Free GitHub Bot</button></div><div id="serviceList" class="space-y-3"><div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between"><div><div class="font-semibold text-sm flex items-center gap-2"><span>shizu-messenger-bot</span><span class="text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400">Running</span></div><div class="text-xs text-slate-400 mt-0.5">GitHub Messenger Bot • 24/7 Active</div></div><span class="text-xs text-emerald-400 font-mono">ONLINE</span></div><div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between"><div><div class="font-semibold text-sm flex items-center gap-2"><span>prime-mongodb-cluster</span><span class="text-[11px] px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-400">Healthy</span></div><div class="text-xs text-slate-400 mt-0.5">Managed DB • NVMe Storage</div></div><span class="text-xs text-cyan-400 font-mono">DB OK</span></div></div></div>
+      <div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col"><div class="flex items-center justify-between mb-3"><h3 class="font-bold text-lg">1-Minute Deploy &amp; Trial Console</h3><span class="text-xs text-pink-400 font-mono">bKash/Nagad: 01729346749</span></div><div id="consoleOutput" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs text-slate-300 h-56 overflow-y-auto space-y-1.5"><div class="text-slate-500">[00:00:01] PrimeCloud All-in-One Hosting Engine v3.2 initialized.</div><div class="text-emerald-400">[00:00:02] Promo Active: New User IDs get 1 Month FREE for GitHub Messenger Bots!</div><div class="text-pink-400">[00:00:03] Paid Plans Gateway: bKash &amp; Nagad Send Money -&gt; 01729346749</div></div></div>
+    </div>
+  </section>
+
+  <!-- Checkout & Deploy Modal -->
+  <div id="checkoutModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-lg w-full p-6 shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4"><h3 id="modalHeaderTitle" class="text-xl font-bold">1-Minute Hosting Order &amp; Deploy</h3><button onclick="closeCheckoutModal()" class="text-slate-400 hover:text-white text-xl leading-none">&times;</button></div>
+      <div id="freeTrialBox" class="hidden bg-emerald-950/60 border border-emerald-500/40 rounded-xl p-4 mb-4 text-xs space-y-2"><div class="flex justify-between"><span class="text-slate-300">Offer Plan:</span><span class="font-bold text-emerald-400">GitHub Messenger Bot — 1 Month FREE</span></div><div class="flex justify-between"><span class="text-slate-300">Price for 30 Days:</span><span class="font-bold text-white">0 BDT (Free Trial)</span></div><p class="text-emerald-200/90 pt-1">শর্ত: শুধুমাত্র <strong>New User ID</strong> এবং <strong>GitHub Messenger Bot</strong> রিপোজিটরি (github.com/...) রান করার জন্য ১ মাস সম্পূর্ণ ফ্রি পাবেন (প্রতি নতুন আইডিতে ১ বার)।</p></div>
+      <div id="paidPaymentBox" class="bg-slate-950 border border-pink-500/30 rounded-xl p-4 mb-4 text-xs space-y-2"><div class="flex justify-between"><span class="text-slate-400">Selected Package:</span><span id="modalPlanLabel" class="font-bold text-brand-400">Pro Turbo</span></div><div class="flex justify-between"><span class="text-slate-400">1 Month Price:</span><span id="modalAmountLabel" class="font-bold text-emerald-400">850 BDT</span></div><div class="flex justify-between items-center pt-1.5 border-t border-slate-800"><span class="text-slate-300">bKash / Nagad (Send Money):</span><div class="flex items-center gap-2"><span id="adminPayNumber" class="font-mono font-bold text-sm text-pink-400 select-all">01729346749</span><button type="button" onclick="copyPayNumber()" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-[11px] text-white">Copy</button></div></div><p class="text-slate-400 pt-1">bKash বা Nagad অ্যাপ থেকে <strong>Send Money</strong> অপশনে গিয়ে <strong>01729346749</strong> নম্বরে টাকা পাঠিয়ে নিচের ফর্মটি পূরণ করুন।</p></div>
+      <form id="checkoutForm" class="space-y-3.5 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div><label class="block text-slate-300 mb-1 text-xs">Hosting Type</label><select id="hostingType" onchange="onHostingTypeChange()" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none text-xs"><option value="GitHub Messenger Bot (1-Mo Free for New ID)">GitHub Messenger Bot (1-Mo Free for New ID)</option><option value="Node.js Messenger / Telegram Bot">Node.js Messenger / Telegram Bot</option><option value="Full-Stack Web App / API">Full-Stack Web App / API</option><option value="Static Site / React / Vite">Static Site / React / Vite</option><option value="Managed Database (Mongo/Postgres)">Managed Database (Mongo/Postgres)</option><option value="Custom Docker Container">Custom Docker Container</option><option value="Dedicated Root VPS">Dedicated Root VPS</option></select></div><div><label class="block text-slate-300 mb-1 text-xs">Project / Bot Name</label><input id="appName" type="text" required placeholder="e.g. sizu-bot-pro" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none text-xs" /></div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div><label class="block text-slate-300 mb-1 text-xs">User Account ID / Email (New ID Check)</label><input id="userAccountId" type="text" required placeholder="e.g. newuser@gmail.com or @username" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none text-xs" /></div><div><label class="block text-slate-300 mb-1 text-xs">GitHub Bot Repo URL <span id="repoReqTag" class="text-emerald-400">(Required for Free Trial)</span></label><input id="repoUrl" type="url" placeholder="https://github.com/username/messenger-bot" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none text-xs" /></div></div>
+        <div id="paidFieldsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-3"><div><label class="block text-slate-300 mb-1 text-xs">Payment Method</label><select id="payMethod" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none text-xs"><option value="bKash Send Money">bKash Send Money</option><option value="Nagad Send Money">Nagad Send Money</option></select></div><div><label class="block text-slate-300 mb-1 text-xs">Sender Number</label><input id="senderNum" type="text" placeholder="01XXXXXXXXX" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none font-mono text-xs" /></div><div><label class="block text-slate-300 mb-1 text-xs">TrxID</label><input id="trxId" type="text" placeholder="9A7B6C5D4E" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 focus:border-brand-500 focus:outline-none font-mono text-xs uppercase" /></div></div>
+        <div id="modalAlert" class="hidden text-xs text-rose-400 bg-rose-950/50 border border-rose-500/30 rounded-lg p-2.5"></div>
+        <div class="pt-2 flex justify-end gap-3"><button type="button" onclick="closeCheckoutModal()" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs">Cancel</button><button id="submitBtn" type="submit" class="px-5 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 font-semibold text-white text-xs">Submit &amp; Launch (60s)</button></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const checkoutModal = document.getElementById('checkoutModal');
+    const consoleBox = document.getElementById('consoleOutput');
+    const modalAlert = document.getElementById('modalAlert');
+    let currentPlan = 'Pro Turbo';
+    let currentAmount = '850 BDT';
+    let isFreeTrialMode = false;
+
+    function setTrialUI(freeMode) {
+      isFreeTrialMode = freeMode;
+      document.getElementById('freeTrialBox').classList.toggle('hidden', !freeMode);
+      document.getElementById('paidPaymentBox').classList.toggle('hidden', freeMode);
+      document.getElementById('paidFieldsGrid').classList.toggle('hidden', freeMode);
+      document.getElementById('repoUrl').required = freeMode;
+      document.getElementById('senderNum').required = !freeMode;
+      document.getElementById('trxId').required = !freeMode;
+      const btn = document.getElementById('submitBtn');
+      btn.className = 'px-5 py-2 rounded-lg font-semibold text-white text-xs ' +
+        (freeMode ? 'bg-emerald-600 hover:bg-emerald-500' : 'bg-brand-600 hover:bg-brand-500');
+      btn.textContent = freeMode ? 'Submit Free Trial Request' : 'Submit Payment for Review';
+    }
+
+    function onHostingTypeChange() {
+      const selectedType = document.getElementById('hostingType').value;
+      const free = selectedType === 'GitHub Messenger Bot (1-Mo Free for New ID)';
+      if (free) {
+        currentPlan = 'GitHub Bot Free (New ID)';
+        currentAmount = '0 BDT (1 Month Free)';
+      } else if (isFreeTrialMode) {
+        currentPlan = 'Bot Starter';
+        currentAmount = '490 BDT';
+      }
+      document.getElementById('modalPlanLabel').textContent = currentPlan;
+      document.getElementById('modalAmountLabel').textContent = currentAmount;
+      setTrialUI(free);
+    }
+
+    function openCheckoutModal(plan, amount, defaultType, freeMode = false) {
+      modalAlert.classList.add('hidden');
+      currentPlan = plan; currentAmount = amount;
+      document.getElementById('modalPlanLabel').textContent = plan;
+      document.getElementById('modalAmountLabel').textContent = amount;
+      if (defaultType) document.getElementById('hostingType').value = defaultType;
+      setTrialUI(freeMode);
+      checkoutModal.classList.remove('hidden');
+      checkoutModal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      checkoutModal.classList.add('hidden');
+      checkoutModal.classList.remove('flex');
+    }
+
+    function copyPayNumber() {
+      navigator.clipboard.writeText('01729346749')
+        .then(() => appendLog('Payment number copied.', 'text-pink-400'))
+        .catch(() => showModalError('Clipboard unavailable. Copy the number manually.'));
+    }
+
+    function appendLog(message, colorClass = 'text-slate-300') {
+      const time = new Date().toLocaleTimeString('en-GB', { hour12: false });
+      const line = document.createElement('div');
+      line.className = colorClass;
+      line.textContent = `[${time}] ${message}`;
+      consoleBox.appendChild(line);
+      consoleBox.scrollTop = consoleBox.scrollHeight;
+    }
+
+    function showModalError(message) {
+      modalAlert.textContent = message;
+      modalAlert.classList.remove('hidden');
+    }
+
+    document.getElementById('checkoutForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      modalAlert.classList.add('hidden');
+
+      const type = document.getElementById('hostingType').value;
+      const app = document.getElementById('appName').value.trim();
+      const userId = document.getElementById('userAccountId').value.trim();
+      const repoUrl = document.getElementById('repoUrl').value.trim();
+      const free = isFreeTrialMode;
+      const payload = {
+        hostingType: type,
+        appName: app,
+        userAccountId: userId,
+        repoUrl: repoUrl || undefined,
+        isFreeTrial: free
+      };
+
+      if (!app || !userId) return showModalError('Please fill in all required fields.');
+
+      if (free) {
+        payload.paymentMethod = null;
+      } else {
+        payload.paymentMethod = document.getElementById('payMethod').value;
+        payload.senderNumber = document.getElementById('senderNum').value.trim();
+        payload.transactionId = document.getElementById('trxId').value.trim().toUpperCase();
+        if (!payload.senderNumber || !payload.transactionId)
+          return showModalError('Enter sender number and transaction ID.');
+      }
+
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      try {
+        const response = await fetch('/api/orders', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.message || 'Could not submit request.');
+
+        closeCheckoutModal();
+        appendLog(`Order ${result.order.orderNumber} submitted successfully.`, 'text-emerald-400');
+        appendLog(free
+          ? 'Free-trial request is waiting for admin review.'
+          : 'Payment details received. Hosting starts only after payment verification.',
+          'text-cyan-300');
+        document.getElementById('checkoutForm').reset();
+      } catch (err) {
+        showModalError(err.message || 'Server connection failed. Please try again.');
+      } finally {
+        submitBtn.disabled = false;
+        setTrialUI(free);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PrimeCloud Admin</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen p-4 sm:p-8">
+<main class="max-w-6xl mx-auto">
+  <h1 class="text-2xl font-bold mb-1">PrimeCloud Admin</h1>
+  <p class="text-slate-400 text-sm mb-6">Review order requests. Never mark a payment verified until you confirm it in your payment account.</p>
+  <div class="flex flex-col sm:flex-row gap-2 mb-5">
+    <input id="key" type="password" placeholder="Admin API key" class="flex-1 rounded-lg bg-slate-900 border border-slate-700 p-3">
+    <button onclick="loadOrders()" class="rounded-lg bg-indigo-600 px-5 py-3 font-semibold">Load Orders</button>
+  </div>
+  <div id="notice" class="text-sm text-amber-300 mb-4"></div>
+  <div id="orders" class="grid gap-4"></div>
+</main>
+<script>
+async function loadOrders(){
+  const key=document.getElementById('key').value;
+  const box=document.getElementById('orders'), note=document.getElementById('notice');
+  note.textContent='Loading...'; box.innerHTML='';
+  try{
+    const r=await fetch('/api/admin/orders',{headers:{'x-admin-key':key}});
+    const data=await r.json(); if(!r.ok) throw new Error(data.message||'Request failed');
+    note.textContent=`${data.orders.length} recent order(s)`;
+    for(const o of data.orders){
+      const card=document.createElement('section');
+      card.className='rounded-xl border border-slate-800 bg-slate-900 p-4';
+      const title=document.createElement('h2'); title.className='font-bold text-lg'; title.textContent=`${o.orderNumber} — ${o.appName}`;
+      const details=document.createElement('p'); details.className='text-sm text-slate-300 whitespace-pre-wrap my-2';
+      details.textContent=`${o.plan} | ${o.amountBDT} BDT\nType: ${o.hostingType}\nUser: ${o.userAccountId}\nRepo: ${o.repoUrl||'—'}\nPayment: ${o.paymentMethod||'Free trial'} | Sender: ${o.senderNumber||'—'} | TrxID: ${o.transactionId||'—'}\nPayment status: ${o.paymentStatus}\nCreated: ${new Date(o.createdAt).toLocaleString()}`;
+      const controls=document.createElement('div'); controls.className='flex flex-wrap gap-2 items-center';
+      const select=document.createElement('select'); select.className='rounded bg-slate-800 p-2 text-sm';
+      ['pending','approved','rejected','provisioning','active'].forEach(s=>{const op=document.createElement('option');op.value=s;op.textContent=s;op.selected=o.status===s;select.appendChild(op)});
+      const pay=document.createElement('select'); pay.className='rounded bg-slate-800 p-2 text-sm';
+      ['unverified','verified','rejected','not_required'].forEach(s=>{const op=document.createElement('option');op.value=s;op.textContent='Payment: '+s;op.selected=o.paymentStatus===s;pay.appendChild(op)});
+      const noteInput=document.createElement('input'); noteInput.className='rounded bg-slate-800 p-2 text-sm flex-1 min-w-40'; noteInput.placeholder='Admin note'; noteInput.value=o.adminNote||'';
+      const save=document.createElement('button'); save.className='rounded bg-emerald-700 px-4 py-2 text-sm'; save.textContent='Save';
+      save.onclick=async()=>{save.disabled=true;try{const resp=await fetch('/api/admin/orders/'+o._id,{method:'PATCH',headers:{'Content-Type':'application/json','x-admin-key':key},body:JSON.stringify({status:select.value,paymentStatus:pay.value,adminNote:noteInput.value})});const d=await resp.json();if(!resp.ok)throw new Error(d.message);note.textContent='Saved '+o.orderNumber; }catch(e){note.textContent=e.message}finally{save.disabled=false}};
+      controls.append(select,pay,noteInput,save); card.append(title,details,controls); box.appendChild(card);
+    }
+  }catch(e){note.textContent=e.message}
+}
+</script>
+</body></html>
